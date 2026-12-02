@@ -3,7 +3,7 @@
 This project is a simple voice-driven virtual assistant built in Python.
 It is a **proof of concept**, not a full conversational assistant.
 
-Dominican University Assignment: MSSD-745 | Week 1
+Dominican University Assignment: MSSD-744 | Week 1
 
 ## What it can do
 
